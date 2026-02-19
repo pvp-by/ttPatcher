@@ -1,0 +1,38 @@
+# Build
+bin/
+obj/
+out/
+publish/
+
+# Visual Studio / Rider / VSCode
+.vs/
+.idea/
+.vscode/
+
+# User files
+*.user
+*.suo
+*.userprefs
+
+# Logs
+*.log
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# NuGet
+*.nupkg
+packages/
+
+# Publish artifacts
+*.exe
+*.dll
+*.pdb
+*.runtimeconfig.json
+*.deps.json
+
+# Temp
+*.tmp
+*.cache
